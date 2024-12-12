@@ -71,6 +71,11 @@ Dans la capture, nous identifions un échange DNS où le client (adresse IP : 19
 - **Réponses** :
   - 142.250.179.196
 
+**Exemple de capture d'écran dans laquelle on peut voir les différentes en-têtes : **
+Attention, cette capture est différente de celle utilisée pour toute l'analyse. Elle est juste utilisée ici à titre d'exemple.
+
+![Capture d'écran 2024-12-12 210553](https://github.com/user-attachments/assets/c36f68c1-da8a-4a01-b661-88f04315d5c3)
+
 ---
 
 ### 5. Protocole Transport et Ports Utilisés
