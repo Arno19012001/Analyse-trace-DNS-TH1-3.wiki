@@ -4,7 +4,8 @@ Cette analyse montre un échange DNS et illustre les concepts du protocole DNS :
 
 ## Capture d'écran de la trace DNS : 
 
-![Capture d'écran 2024-12-12 120921](https://github.com/user-attachments/assets/e7770285-bbf5-4ba7-8500-b0c48822a07e)
+
+![Capture d'écran 2024-12-12 165337](https://github.com/user-attachments/assets/75d43a30-2a65-490f-a099-84accf948c13)
 
 
 
