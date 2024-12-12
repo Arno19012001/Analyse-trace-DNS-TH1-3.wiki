@@ -4,6 +4,8 @@ Cette analyse montre un échange DNS et illustre les concepts du protocole DNS :
 
 ## Capture d'écran de la trace DNS : 
 
+Voici une capture Wireshark effectué sur GNS3. J'ai fait la capture entre le switch et le resolver. J'ai ensuite fait un ping www.google.com sur le poste de direction.
+
 ![Capture d'écran 2024-12-12 165613](https://github.com/user-attachments/assets/ff7b6b65-cffd-429a-87cf-00fab1b17e06)
 
 ## Rapport d'analyse Wireshark : Protocole DNS
