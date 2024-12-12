@@ -130,7 +130,7 @@ Chaque niveau est interrogé jusqu’à atteindre un serveur autoritatif.
 ---
 
 ### Conclusion
-Cette analyse met en évidence un échange DNS complet et illustre les interactions entre les différents niveaux de la hiérarchie DNS. Elle répond aux consignes et valide les acquis d’apprentissage concernant le protocole DNS.
+Cette analyse met en évidence un échange DNS complet et illustre les interactions entre les différents niveaux de la hiérarchie DNS.
 
 
 
