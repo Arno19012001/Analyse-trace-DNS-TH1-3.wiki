@@ -101,7 +101,7 @@ Chaque niveau est interrogé jusqu’à atteindre un serveur autoritatif.
 
 #### Schéma :
 - Domaine : `www.google.com`.
-- Zone : Informations DNS associées à `google.com` (NS, A, AAAA, etc.).
+- Zone : Informations DNS associées à `google.com` (NS, A, AAAA, etc.). Exemple : `mail.google.com`
 
 ---
 
