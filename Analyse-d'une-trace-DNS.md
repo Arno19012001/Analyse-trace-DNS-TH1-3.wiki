@@ -31,7 +31,7 @@ Dans la capture, nous identifions un échange DNS où le client (adresse IP : 19
 1. **Contact du serveur racine (Root)** :
    Le client interroge les serveurs root pour obtenir les informations NS (serveurs de noms) de la zone .com (paquets No. 7 et 9).
 2. **Contact du TLD** :
-   - Les serveurs TLD (.com) fournissent les informations NS pour `google.com` (paquets No. 11 et 13).
+   - Les serveurs TLD (.com) fournissent les informations NS pour `google.com` (paquet No. 11).
 3. **Contact du serveur autoritatif** :
    - Les serveurs de `google.com` fournissent les enregistrements A et AAAA correspondant (paquets No. 17 et 18).
 
