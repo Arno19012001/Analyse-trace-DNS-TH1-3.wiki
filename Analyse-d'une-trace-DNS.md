@@ -92,7 +92,7 @@ Attention, cette capture est différente de celle utilisée pour toute l'analyse
 
 Dans la trace, le processus itératif est visible :
 1. **Serveur racine** (Root, No. 7 et 9) : Retourne les serveurs TLD (.com).
-2. **Serveur TLD** (No. 11 et 13) : Retourne les serveurs de noms pour `google.com`.
+2. **Serveur TLD** (No. 11) : Retourne les serveurs de noms pour `google.com`.
 3. **Serveur autoritatif** (No. 17 et 18) : Retourne les enregistrements finaux pour `www.google.com`.
 
 Chaque niveau est interrogé jusqu’à atteindre un serveur autoritatif.
@@ -128,9 +128,9 @@ Chaque niveau est interrogé jusqu’à atteindre un serveur autoritatif.
 2. **AAAA (IPv6 Address)** :
    - Enregistrements IPv6 pour `www.google.com` (2a00:1450:400e:803::2004).
 3. **NS (Name Server)** :
-   - Fournit les informations des serveurs de noms (e.g., `ns1.google.com`).
+   - Fournit les informations des serveurs de noms (`ns1.google.com`).
 4. **PTR (Pointer)** :
-   - Utilisé pour les recherches inversées (e.g., résolution de 196.179.250.142 en nom de domaine).
+   - Utilisé pour les recherches inversées (résolution de 196.179.250.142 en nom de domaine).
 
 ---
 
